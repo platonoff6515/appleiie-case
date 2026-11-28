@@ -1,14 +1,16 @@
-# Куски под Ender-5 Max (400 × 400 × 400)
+# Pieces for Ender-5 Max (400 × 400 × 400)
 
-Целиком, без разрезки, печатаются: `stl/keyboard_module.stl`, `stl/top_cover.stl`.
+[Русская версия](README.ru.md)
 
-| Файл | Кусок | Габарит X × Y × Z, мм |
+Printed in one piece, not split: `stl/keyboard_module.stl`, `stl/top_cover.stl`.
+
+| File | Piece | Size X × Y × Z, mm |
 |---|---|---|
-| `tub_1.stl` | перед | 387 × 237 × 101 |
-| `tub_2.stl` | зад | 387 × 219 × 103 |
+| `tub_1.stl` | front | 387 × 237 × 101 |
+| `tub_2.stl` | rear | 387 × 219 × 103 |
 
-## Печать
-Дном на стол, как лежат в файле (дно уже выровнено по столу). Поддержки от стола нужны под шипом дна (он на высоте ≈ 2 мм) и под передним скосом корыта; окна задней стенки проверить в слайсере.
+## Printing
+Bottom on the bed, as oriented in the files (the bottom is already levelled to the bed). Supports from the bed are needed under the floor tongue (about 2 mm up) and under the front slope of the tub; check the rear wall openings in your slicer.
 
-## Сборка
-Шип 2.4 мм × 5 мм на передней части, паз в задней, зазор 0.15 мм на сторону. Штифты — отрезки прутка 1,75 мм длиной 15 мм в отверстия Ø2 (tub, y = 232: штифтов 14). Сначала собрать насухо, затем клей на штифты, в паз и на торцы.
+## Assembly
+Tongue 2.4 mm × 5 mm on the front part, groove in the rear one, clearance 0.15 mm per side. Pins: 15 mm pieces of 1.75 mm filament in holes Ø2 (tub, y = 232: pins: 14). Dry-fit first, then glue the pins, the groove and the mating faces.

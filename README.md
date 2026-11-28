@@ -1,92 +1,94 @@
-# Apple IIe — корпус для 3D-печати
+# Apple IIe — 3D-printable case
 
-Реплика корпуса **Apple IIe** под оригинальную материнскую плату 820-0064-B (NTSC) и клавиатуру на переключателях MX ([apple2e-keyboard](https://github.com/platonoff6515/apple2e-keyboard)). Снаружи корпус повторяет оригинал. Внутри он устроен по-новому: большое корыто, а модуль клавиатуры и крышка над платами снимаются без винтов, держатся на магнитах.
+[Русская версия](README.ru.md)
 
-![В сборе с клавиатурой](docs/fit_assembled.jpg)
+A replica of the **Apple IIe** case for the original 820-0064-B (NTSC) motherboard and a keyboard with MX switches ([apple2e-keyboard](https://github.com/platonoff6515/apple2e-keyboard)). Outside it follows the original. Inside it is redesigned: one large bottom tub, while the keyboard module and the cover over the boards come off without screws and are held by magnets.
 
-> **Статус: в разработке, не напечатан.** Модели проверены примеркой в CAD (плата, клавиатура, блок питания), но живьём корпус ещё не собирался. Перед печатью прочитайте раздел «Ограничения».
+![Assembled with keyboard](docs/fit_assembled.jpg)
 
-## Детали
+> **Status: in development, not yet printed.** The models have been fit-checked in CAD (motherboard, keyboard, power supply), but the case has not been physically assembled. Read "Limitations" before printing.
 
-| Деталь | Файл | Габарит, мм | Что это |
+## Parts
+
+| Part | File | Size, mm | What it is |
 |---|---|---|---|
-| Корыто | [`stl/tub.stl`](stl/tub.stl) | 387 × 451 × 103 | дно и все стенки ниже линии разъёма; перемычка между модулем и крышкой; задняя панель как у оригинала; стойки платы и блока питания; опоры клавиатуры; полки под магниты |
-| Модуль клавиатуры | [`stl/keyboard_module.stl`](stl/keyboard_module.stl) | 380 × 144 × 41 | рамка вокруг клавиш, окно RESET, выступ со светодиодами левее Open Apple; к нему крепится клавиатура |
-| Крышка над платами | [`stl/top_cover.stl`](stl/top_cover.stl) | 374 × 281 × 27 | верх с решёткой и утопленной панелью; снимается для доступа к слотам расширения |
-| Заглушки задней стенки | [`stl/plugs/`](stl/plugs) | — | 12 заглушек окон под разъёмы, 6 файлов: в имени номера окон и сколько штук печатать (`plug_01-02-03-04_x4.stl` — 4 шт.) |
+| Tub | [`stl/tub.stl`](stl/tub.stl) | 387 × 451 × 103 | bottom and all walls below the parting line; crossbar between the module and the cover; rear panel as on the original; standoffs for the motherboard and power supply; keyboard supports; magnet ledges |
+| Keyboard module | [`stl/keyboard_module.stl`](stl/keyboard_module.stl) | 380 × 144 × 41 | bezel around the keys, RESET opening, LED boss to the left of Open Apple; the keyboard mounts to it |
+| Top cover | [`stl/top_cover.stl`](stl/top_cover.stl) | 374 × 281 × 27 | top with the vent grille and recessed panel; lifts off for access to the expansion slots |
+| Rear wall plugs | [`stl/plugs/`](stl/plugs) | — | 12 plugs for the connector openings in 6 files: the name gives the opening numbers and the quantity to print (`plug_01-02-03-04_x4.stl` means 4 pcs) |
 
-[`stl/assembly_preview.stl`](stl/assembly_preview.stl) — все три детали в сборе, только для просмотра.
+[`stl/assembly_preview.stl`](stl/assembly_preview.stl) is all three parts assembled, for viewing only.
 
-![Разобрано](docs/disassembled_front_right.jpg)
-
-| | |
-|---|---|
-| ![Спереди слева](docs/front_left.jpg) | ![Сзади](docs/rear.jpg) |
-| ![Сверху](docs/top.jpg) | ![Корыто](docs/tub.jpg) |
-
-![Левый бок](docs/left_side_ortho.jpg)
-
-## Разрезка под Ender-5 Max (400 × 400 × 400)
-
-На такой стол не помещается только корыто, поэтому оно разрезано на две части: [`stl/ender5max/tub_1.stl`](stl/ender5max/tub_1.stl) (перед, 387 × 237 × 101) и [`stl/ender5max/tub_2.stl`](stl/ender5max/tub_2.stl) (зад, 387 × 219 × 103). Модуль клавиатуры и крышка печатаются целиком.
-
-Стык — шип-паз и 14 штифтов из прутка 1,75 мм на клею; изнутри вдоль шва стенка усилена до 6,2 мм. Порядок печати и сборки — в [`stl/ender5max/README.md`](stl/ender5max/README.md). Пробной печати стыка ещё не было: посадку (зазор 0,15 мм) сначала проверьте.
-
-![Корыто из двух частей](docs/split_tub.jpg)
-
-## Разрезка под стол 200 × 200 × 200
-
-12 кусков в [`stl/200/`](stl/200): корыто — 6, модуль клавиатуры — 2, крышка над платами — 4. Стык тот же: шип-паз и штифты из прутка 1,75 мм на клею. Порядок печати и сборки — в [`stl/200/README.md`](stl/200/README.md).
-
-![Куски под стол 200](docs/split_200.jpg)
-
-Пробной печати ещё не было. Учтите:
-- самый широкий кусок 197,5 мм — проверьте реальную область печати своего принтера, на юбку и brim места нет;
-- стык половин модуля клавиатуры самый слабый: из-за окна клавиш там две узкие полоски и 2 штифта.
-
-## Как собирается
-
-- **Модуль клавиатуры и крышка** ложатся на корыто по линии, где скруглённая кромка переходит в стенку, так что шов снаружи почти не виден. Держат их 15 пар неодимовых магнитов 6 × 2 мм в полках корыта и под оболочкой, а центрируют штифты Ø3 мм, по два на деталь.
-- **Клавиатура** крепится к модулю снизу четырьмя винтами M3 во вплавляемые вставки M3 × 5,7 (отверстие Ø4,1). Наклон 12°, как у оригинала. Модуль снимается вместе с клавиатурой. Разъём клавиатуры (IDC 26 pin) стоит на нижней стороне её платы, и шлейф уходит прямо вниз к материнской плате.
-- **Опоры середины клавиатуры.** С пола корыта поднимаются две стойки, на их торцы клеятся резиновые ножки 3M Bumpon SJ5302 (Ø7,9 × 2,2). При наборе плата ложится на них и не прогибается.
-- **Материнская плата** крепится как в оригинале: 4 винта у заднего края, а спереди и в середине она лежит на 6 опорах там, где у оригинала стоят пластиковые клипсы. Места опор взяты с чертежа основания Apple.
-- **Питание.** Блок Mean Well RT-65 стоит левее платы, на задней стенке разъём AC-014 (C14 с предохранителем и выключателем).
+![Disassembled](docs/disassembled_front_right.jpg)
 
 | | |
 |---|---|
-| ![Корыто с начинкой](docs/fit_open.jpg) | ![Модуль с клавиатурой](docs/fit_keyboard_module.jpg) |
-| ![Модуль снизу](docs/fit_keyboard_module_below.jpg) | ![Опоры клавиатуры](docs/kb_supports.jpg) |
-| ![Выступ светодиодов](docs/led_block.jpg) | ![RESET](docs/reset.jpg) |
+| ![Front left](docs/front_left.jpg) | ![Rear](docs/rear.jpg) |
+| ![Top](docs/top.jpg) | ![Tub](docs/tub.jpg) |
 
-## Задняя стенка
+![Left side](docs/left_side_ortho.jpg)
 
-12 окон под платы расширения сделаны по чертежу основания Apple 805-0556-B: окна под разъёмы серии D и восьмиугольные, все с прорезями под винты. Кроме них есть вырез под разъёмы материнской платы (видео, кассета, джойстик) и окно под разъём питания. Окна закрываются заглушками на защёлках, как у оригинала. Заглушки уже уложены лицом вниз для печати.
+## Split for Ender-5 Max (400 × 400 × 400)
 
-![Задняя стенка](docs/rear_ortho.jpg)
+Only the tub does not fit on this bed, so it is split in two: [`stl/ender5max/tub_1.stl`](stl/ender5max/tub_1.stl) (front, 387 × 237 × 101) and [`stl/ender5max/tub_2.stl`](stl/ender5max/tub_2.stl) (rear, 387 × 219 × 103). The keyboard module and the top cover print in one piece.
+
+The joint is a tongue and groove plus 14 glued pins cut from 1.75 mm filament; the wall is thickened to 6.2 mm on the inside along the seam. For printing and assembly see [`stl/ender5max/README.md`](stl/ender5max/README.md). The joint has not been test-printed yet: check the fit (0.15 mm clearance) first.
+
+![Tub in two parts](docs/split_tub.jpg)
+
+## Split for a 200 × 200 × 200 build volume
+
+12 pieces in [`stl/200/`](stl/200): tub — 6, keyboard module — 2, top cover — 4. Same joint: tongue and groove plus glued pins from 1.75 mm filament. For printing and assembly see [`stl/200/README.md`](stl/200/README.md).
+
+![Pieces for a 200 mm bed](docs/split_200.jpg)
+
+Not test-printed yet. Note:
+- the widest piece is 197.5 mm — check the real printable area of your printer; there is no room for a skirt or brim;
+- the joint between the keyboard module halves is the weakest: because of the key opening it is only two narrow strips and 2 pins.
+
+## How it goes together
+
+- **Keyboard module and top cover** rest on the tub along the line where the rounded edge turns into the wall, so the seam is barely visible from outside. They are held by 15 pairs of 6 × 2 mm neodymium magnets in the tub ledges and under the shell, and located by Ø3 mm pins, two per part.
+- **Keyboard** is fastened to the module from below with four M3 screws into M3 × 5.7 heat-set inserts (Ø4.1 hole). Tilt is 12°, as on the original. The module comes off together with the keyboard. The keyboard connector (26-pin IDC) is on the underside of its board, so the ribbon cable goes straight down to the motherboard.
+- **Supports under the middle of the keyboard.** Two posts rise from the tub floor with 3M Bumpon SJ5302 rubber feet (Ø7.9 × 2.2) glued on top. The board rests on them while typing and does not flex.
+- **Motherboard** is mounted as in the original: 4 screws at the rear edge, while at the front and middle it rests on 6 supports where the original has plastic clips. Support positions come from Apple's drawing of the base.
+- **Power.** A Mean Well RT-65 supply sits to the left of the motherboard; the rear wall takes an AC-014 inlet (C14 with fuse and switch).
 
 | | |
 |---|---|
-| ![Окна без заглушек](docs/rear_slots.jpg) | ![Заглушка DB-25](docs/plug.jpg) |
+| ![Tub with internals](docs/fit_open.jpg) | ![Module with keyboard](docs/fit_keyboard_module.jpg) |
+| ![Module from below](docs/fit_keyboard_module_below.jpg) | ![Keyboard supports](docs/kb_supports.jpg) |
+| ![LED boss](docs/led_block.jpg) | ![RESET](docs/reset.jpg) |
 
-## Что понадобится
+## Rear wall
 
-| Что | Кол-во |
+The 12 expansion openings follow Apple's base drawing 805-0556-B: D-sub and octagonal openings, all with screw slots. There is also a cutout for the motherboard connectors (video, cassette, game I/O) and an opening for the power inlet. Openings are closed with snap-in plugs, as on the original. The plugs are already laid face down for printing.
+
+![Rear wall](docs/rear_ortho.jpg)
+
+| | |
 |---|---|
-| Магниты неодимовые 6 × 2 мм | 30 |
-| Штифты Ø3 мм (например, отрезки прутка) | 4 |
-| Вставки резьбовые вплавляемые M3 × 5,7 (наружный Ø4,6) | 4 |
-| Винты M3 | 4 |
-| Резиновые ножки 3M Bumpon SJ5302 | 2 |
-| Блок питания Mean Well RT-65 и разъём AC-014 | по 1 |
+| ![Openings without plugs](docs/rear_slots.jpg) | ![DB-25 plug](docs/plug.jpg) |
 
-## Ограничения
+## What you need
 
-- **Детали больше стола обычного принтера.** Корыто 387 × 451 мм, модуль и крышка тоже не помещаются на 250 × 250. Есть разрезка под стол 400 × 400 (Ender-5 Max) и под 200 × 200 × 200.
-- **Окна задней стенки** взяты с чертежа европейского варианта основания, а по высоте привязаны по фото с точностью ±2 мм. Перед печатью их стоит сверить по живой плате и разъёмам.
-- **Прорези решётки на боках** сквозные, у оригинала на их месте вентиляция.
+| Item | Qty |
+|---|---|
+| Neodymium magnets 6 × 2 mm | 30 |
+| Ø3 mm pins (e.g. pieces of filament) | 4 |
+| M3 × 5.7 heat-set threaded inserts (Ø4.6 outer) | 4 |
+| M3 screws | 4 |
+| 3M Bumpon SJ5302 rubber feet | 2 |
+| Mean Well RT-65 power supply and AC-014 inlet | 1 each |
 
-## Происхождение и лицензия
+## Limitations
 
-Внешняя форма корпуса построена по 3D-модели [Apple IIe](https://www.thingiverse.com/thing:1713038) автора **Charles Mangin**, лицензия [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Модель разбита на детали, дополнена креплениями, стойками и задней стенкой.
+- **The parts are larger than a typical printer bed.** The tub is 387 × 451 mm; the module and cover do not fit on 250 × 250 either. Splits are provided for 400 × 400 (Ender-5 Max) and 200 × 200 × 200.
+- **Rear openings** are taken from the drawing of the European version of the base, and their height was set from a photo with ±2 mm accuracy. Check them against a real motherboard and connectors before printing.
+- **Vent slots** on the sides go all the way through; the original has ventilation in their place.
 
-Файлы этого репозитория — производная работа и распространяются по той же лицензии **CC BY-SA 4.0**: можно использовать, изменять и продавать при указании авторов (Charles Mangin и этот проект) и с сохранением лицензии. Apple и Apple IIe — товарные знаки Apple Inc. Проект с Apple не связан.
+## Origin and license
+
+The outer shape is based on the [Apple IIe](https://www.thingiverse.com/thing:1713038) 3D model by **Charles Mangin**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The model was split into parts and extended with mounts, standoffs and a rear wall.
+
+The files in this repository are a derivative work under the same **CC BY-SA 4.0** license: you may use, modify and sell them as long as you credit the authors (Charles Mangin and this project) and keep the license. Apple and Apple IIe are trademarks of Apple Inc. This project is not affiliated with Apple.
